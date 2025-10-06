@@ -1,0 +1,6 @@
+google-cloud-aiplatform>=1.38.0
+vertexai>=1.38.0
+cloudpickle>=2.2.0
+dill>=0.3.6
+tblib>=1.7.0
+protobuf>=4.21.0
